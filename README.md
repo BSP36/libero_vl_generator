@@ -1,4 +1,4 @@
-<h1 align="center">libero_vl_generator</h1>
+<h1 align="center">LIBERO VL Generator</h1>
 
 <p align="center">
   <b>Vision-language co-training data for VLA models, generated from LIBERO episodes.</b><br>
@@ -10,7 +10,6 @@
   <img alt="license: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776ab">
   <img alt="benchmark: LIBERO" src="https://img.shields.io/badge/benchmark-LIBERO-orange">
-  <img alt="12 question types" src="https://img.shields.io/badge/question%20types-12-lightgrey">
 </p>
 
 <p align="center">
