@@ -1,0 +1,43 @@
+{
+ "qtype": "ground1",
+ "placeholders": [
+  "noun",
+  "view"
+ ],
+ "train": [
+  "Where is the {noun} in {view}? Please provide the bounding box in format (x1, y1, x2, y2).",
+  "Locate the {noun} in {view} and give its bounding box as (x1, y1, x2, y2).",
+  "What is the bounding box of the {noun} in {view}?",
+  "Give the box of the {noun} in {view} in the format (x1, y1, x2, y2).",
+  "Find the {noun} in {view}.",
+  "In {view}, where can the {noun} be found? Answer with its bounding box.",
+  "Show me where the {noun} is in {view}.",
+  "Output the bounding box (x1, y1, x2, y2) of the {noun} visible in {view}.",
+  "Which region of {view} contains the {noun}?",
+  "Point out the {noun} in {view} with a bounding box.",
+  "Where does the {noun} appear in {view}?",
+  "Can you locate the {noun} in {view}?",
+  "Draw a bounding box around the {noun} in {view} and report it as (x1, y1, x2, y2).",
+  "In {view}, which area does the {noun} occupy?",
+  "Please give the bounding box of the {noun} in {view}.",
+  {"text": "Where is the {noun} in {view}? Reply with the bounding box only.", "style": "short"},
+  "Give me the (x1, y1, x2, y2) box for the {noun} in {view}.",
+  "I need the bounding box of the {noun} in {view}.",
+  "{view} shows a {noun}. Where is it?",
+  "Could you tell me where the {noun} is in {view}?",
+  "Mark the {noun} in {view} with a bounding box (x1, y1, x2, y2).",
+  {"text": "Where is the {noun} in {view}? Answer with a full sentence.", "style": "sentence"},
+  {"text": "Give the bounding box of the {noun} in {view} and say where it is in the image.", "style": "explain"},
+  {"text": "Just give me the bounding box of the {noun} in {view}.", "style": "short"},
+  "What are the coordinates of the {noun} in {view}? Use the format (x1, y1, x2, y2).",
+  {"text": "Locate the {noun} in {view}: give its bounding box and say which part of the image it is in.", "style": "explain"},
+  {"text": "In {view}, where is the {noun}? Please answer in a full sentence with its bounding box.", "style": "sentence"}
+ ],
+ "heldout": [
+  "Please mark the location of the {noun} in {view} using a bounding box in format (x1, y1, x2, y2).",
+  "I am looking for the {noun}; where is it in {view}?",
+  "Report the bounding box that encloses the {noun} in {view}.",
+  "Tell me the position of the {noun} in {view}.",
+  "Give the position of the {noun} in {view} as a bounding box."
+ ]
+}

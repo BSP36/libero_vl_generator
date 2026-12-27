@@ -1,0 +1,43 @@
+{
+ "qtype": "yn_left",
+ "placeholders": [
+  "x",
+  "y",
+  "view"
+ ],
+ "train": [
+  "In {view}, is the {x} to the left of the {y}? Answer yes or no.",
+  "Is the {x} on the left side of the {y} in {view}? Answer yes or no.",
+  "In {view}, does the {x} appear to the left of the {y}?",
+  "Looking at {view}, is the {y} to the right of the {x}? Please answer yes or no.",
+  "Is the {x} left of the {y} in {view}?",
+  "Yes or no: in {view}, is the {x} further left than the {y}?",
+  "In {view}, is the {x} located left of the {y}? Reply with yes or no.",
+  "Does the {y} lie to the right of the {x} in {view}?",
+  "In {view}, is the {x} found to the left of the {y}? Answer yes or no.",
+  "Is the {x} positioned to the left of the {y} as seen in {view}?",
+  "In {view}, is the {x} closer to the left edge than the {y}?",
+  "Can you tell if the {x} is to the left of the {y} in {view}? Answer yes or no.",
+  {"text": "Answer in one word: in {view}, is the {x} left of the {y}?", "style": "short"},
+  {"text": "Tell me whether the {x} is to the left of the {y} in {view}, and briefly say why.", "style": "explain"},
+  "Please check whether the {x} is to the left of the {y} in {view}. Answer yes or no.",
+  {"text": "Answer with a full sentence: is the {x} to the left of the {y} in {view}?", "style": "sentence"},
+  "From the viewpoint of {view}, is the {x} on the left of the {y}?",
+  {"text": "Reply with yes or no only: is the {x} left of the {y} in {view}?", "style": "short"},
+  "Would you say the {x} is to the left of the {y} in {view}?",
+  {"text": "Compare the positions of the {x} and the {y} in {view}: is the {x} on the left? Answer yes or no and say why.", "style": "explain"},
+  "Do you see the {x} to the left of the {y} in {view}? Please answer yes or no.",
+  {"text": "Tell me in a full sentence whether the {x} is left of the {y} in {view}.", "style": "sentence"},
+  "Going from left to right in {view}, does the {x} come before the {y}?",
+  "Is it true that the {x} is to the left of the {y} in {view}? Answer yes or no.",
+  "Horizontally, is the {x} to the left of the {y} in {view}?",
+  "With respect to {view}, is the {x} on the left-hand side of the {y}? Answer yes or no."
+ ],
+ "heldout": [
+  "Tell me with a yes or no whether the {x} is to the left of the {y} in {view}.",
+  "Seen in {view}, does the {x} sit left of the {y}?",
+  "In {view}, is the {y} on the right-hand side of the {x}? Just say yes or no.",
+  "Could you tell me if the {x} is left of the {y} in {view}? Answer yes or no.",
+  "Is the {x} on the {y}'s left in {view}?"
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "qtype": "task_progress",
+ "placeholders": [
+  "instr",
+  "x",
+  "prep",
+  "y",
+  "region",
+  "state",
+  "done",
+  "todo",
+  "done_part",
+  "where",
+  "rest"
+ ],
+ "weights": {
+  "sentence": 20,
+  "short": 15,
+  "explain": 35,
+  "conversational": 30
+ },
+ "styles": {
+  "sentence": {
+   "yes": [
+    "Yes.",
+    "Yes, the task has been completed.",
+    "Yes, it is done.",
+    "Yes, the task is complete.",
+    "Yes, that has been done."
+   ],
+   "no": [
+    "No.",
+    "No, the task has not been completed yet.",
+    "No, it is not done yet.",
+    "No, the task is not complete.",
+    "No, not yet."
+   ]
+  },
+  "short": {
+   "yes": [
+    "Yes.",
+    "Yes"
+   ],
+   "no": [
+    "No.",
+    "No"
+   ]
+  },
+  "explain": {
+   "yes": [
+    "Yes, {done}.",
+    "Yes, the task is complete: {done}.",
+    "Yes. The task is done because {done}.",
+    "Yes, the task '{instr}' is complete, since {done}.",
+    "Yes, the task is finished: {done}.",
+    "Yes, the task '{instr}' has been completed."
+   ],
+   "no": [
+    "No, {todo}.",
+    "No, the task is not complete: {todo}.",
+    "No, {done_part}, but {todo}.",
+    "No, the task is not finished yet: {todo}.",
+    "No. So far {done_part}, but {todo}.",
+    "No, the task '{instr}' is not complete yet."
+   ]
+  },
+  "conversational": {
+   "yes": [
+    "Yes, all done: {done}.",
+    "Yes, it is finished; {done} now.",
+    "Yes, the task is complete, {done}.",
+    "Yes, {done}, so the task is done."
+   ],
+   "no": [
+    "No, not quite: {todo}.",
+    "No, there is still work to do: {todo}.",
+    "No, {done_part}, but {todo}.",
+    "No, it is not finished; {todo}.",
+    "No, not yet: {todo}."
+   ]
+  }
+ },
+ "subs": {
+  "atom_put": {
+   "styles": {
+    "sentence": {
+     "yes": [
+      "Yes.",
+      "Yes, that is right.",
+      "Yes, the {x} is {prep} the {y}.",
+      "Yes, that has been done.",
+      "Yes, it is done."
+     ],
+     "no": [
+      "No.",
+      "No, not yet.",
+      "No, that has not been done yet.",
+      "No, the {x} is not {prep} the {y} yet.",
+      "No, it is not done yet."
+     ]
+    },
+    "short": {
+     "yes": [
+      "Yes.",
+      "Yes"
+     ],
+     "no": [
+      "No.",
+      "No"
+     ]
+    },
+    "explain": {
+     "yes": [
+      "Yes, the {x} is {prep} the {y}, but {rest}.",
+      "Yes. That part is done, but {rest}.",
+      "Yes, the {x} is {prep} the {y}; to finish the task, {rest}.",
+      "Yes, the {x} is {prep} the {y} now, while {rest}.",
+      "Yes, the {x} is {prep} the {y} now."
+     ],
+     "no": [
+      "No, the {x} is {where}, not {prep} the {y}.",
+      "No. The {x} is currently {where}.",
+      "No, the {x} is {where}; it still has to be put {prep} the {y}.",
+      "No, {done_part}, but the {x} is not {prep} the {y} yet.",
+      "No. So far {done_part}, but the {x} still has to be put {prep} the {y}.",
+      "No, the {x} is not {prep} the {y} yet."
+     ]
+    },
+    "conversational": {
+     "yes": [
+      "Yes, the {x} is already {prep} the {y}, but {rest}.",
+      "Yes, that is done, but {rest}.",
+      "Yes, the {x} is {prep} the {y}, and now {rest}.",
+      "Yes, that step is done; {rest}."
+     ],
+     "no": [
+      "No, it is {where} right now.",
+      "No, the {x} is {where} at the moment.",
+      "No, not yet; the {x} is {where}.",
+      "No, I see the {x} {where}, not {prep} the {y}.",
+      "No, {done_part}, but the {x} still has to be put {prep} the {y}."
+     ]
+    }
+   }
+  },
+  "atom_state": {
+   "styles": {
+    "sentence": {
+     "yes": [
+      "Yes.",
+      "Yes, that is right.",
+      "Yes, the {region} has been {state}.",
+      "Yes, that has been done.",
+      "Yes, it is done."
+     ],
+     "no": [
+      "No.",
+      "No, not yet.",
+      "No, the {region} has not been {state} yet.",
+      "No, that has not been done yet.",
+      "No, it is not done yet."
+     ]
+    },
+    "short": {
+     "yes": [
+      "Yes.",
+      "Yes"
+     ],
+     "no": [
+      "No.",
+      "No"
+     ]
+    },
+    "explain": {
+     "yes": [
+      "Yes, the {region} has been {state}, but {rest}.",
+      "Yes, the {region} has been {state}; to finish the task, {rest}.",
+      "Yes. That part is done, but {rest}.",
+      "Yes, the {region} has been {state}, while {rest}.",
+      "Yes, the {region} has been {state}."
+     ],
+     "no": [
+      "No, {done_part}, but the {region} has not been {state} yet.",
+      "No, the {region} still has to be {state}, although {done_part}.",
+      "No. So far {done_part}, but the {region} still has to be {state}.",
+      "No, the {region} has not been {state} yet, though {done_part}.",
+      "No, the {region} still has to be {state}."
+     ]
+    },
+    "conversational": {
+     "yes": [
+      "Yes, it has been {state}, but {rest}.",
+      "Yes, that is done, and now {rest}.",
+      "Yes, that step is done; {rest}.",
+      "Yes, the {region} has been {state}, but the task goes on: {rest}."
+     ],
+     "no": [
+      "No, {done_part}, but the {region} still has to be {state}.",
+      "No, not yet; {done_part}, but the {region} has not been {state}.",
+      "No, {done_part}, while the {region} still has to be {state}.",
+      "No, only part of the task is done: {done_part}."
+     ]
+    }
+   }
+  }
+ }
+}

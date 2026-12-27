@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "libero_vl_generator"
+version = "1.0.0"
+description = "Vision-language co-training samples (grounding, relations, yes/no, captions, task progress) from LIBERO episodes, with ground truth taken from the simulator"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+# The render stage also needs LIBERO (https://github.com/Lifelong-Robot-Learning/LIBERO) and its simulator stack
+# (robosuite, mujoco, bddl); install them as the LIBERO README describes. The generate / gate / QA stages need only these.
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.10",
+    "pillow>=10",
+    "h5py>=3.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+figures = ["matplotlib>=3.7"]      # scripts/make_readme_figures.py
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

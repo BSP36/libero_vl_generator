@@ -1,0 +1,80 @@
+{
+ "qtype": "yn_pred",
+ "placeholders": [
+  "x",
+  "prep",
+  "y",
+  "b_x",
+  "b_y",
+  "where"
+ ],
+ "weights": {
+  "sentence": 20,
+  "short": 15,
+  "explain": 35,
+  "conversational": 30
+ },
+ "styles": {
+  "sentence": {
+   "yes": [
+    "Yes.",
+    "Yes, that is right.",
+    "Yes, that is correct.",
+    "Yes, the {x} is {prep} the {y}.",
+    "Yes, correct."
+   ],
+   "no": [
+    "No.",
+    "No, that is not right.",
+    "No, that is not correct.",
+    "No, the {x} is not {prep} the {y}.",
+    "No, not at the moment."
+   ]
+  },
+  "short": {
+   "yes": [
+    "Yes.",
+    "Yes"
+   ],
+   "no": [
+    "No.",
+    "No"
+   ]
+  },
+  "explain": {
+   "yes": [
+    "Yes, the {x} at {b_x} is {prep} the {y}.",
+    "Yes. The {x} is {prep} the {y}, which is at {b_y}.",
+    "Yes, the {x} is {prep} the {y} at {b_y}.",
+    "Yes. The {x} at {b_x} is {prep} the {y} at {b_y}.",
+    "Yes, the {y} at {b_y} has the {x} {prep} it.",
+    "Yes, the {x} is {prep} the {y}."
+   ],
+   "no": [
+    "No. The {x} is {where}.",
+    "No, the {x} is {where}, not {prep} the {y}.",
+    "No. The {x} at {b_x} is {where}.",
+    "No, the {x} is not {prep} the {y}; it is {where}.",
+    "No, the {x} at {b_x} is not {prep} the {y}.",
+    "No, the {x} is not {prep} the {y}."
+   ]
+  },
+  "conversational": {
+   "yes": [
+    "Yes, you can find the {x} {prep} the {y} at {b_y}.",
+    "Yes, it is right there {prep} the {y} at {b_y}.",
+    "Yes, I can see the {x} {prep} the {y} at {b_y}.",
+    "Yes, the {x} you see at {b_x} is {prep} the {y}.",
+    "Yes, the {x} at {b_x} is sitting {prep} the {y}."
+   ],
+   "no": [
+    "No, it is {where}.",
+    "No, I see the {x} {where} instead.",
+    "No, the {x} is actually {where}.",
+    "No, you will find the {x} {where}.",
+    "No, the {x} at {b_x} is {where} instead.",
+    "No, I see the {x} at {b_x}, and it is {where}."
+   ]
+  }
+ }
+}

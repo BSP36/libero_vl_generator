@@ -1,0 +1,63 @@
+{
+ "name": "xiaomi_robotics",
+ "formats": {
+  "two_view_intro": {
+   "share": 0.4,
+   "images": [
+    "base",
+    "wrist"
+   ],
+   "prefix": "The following observations are captured from multiple views.\n# Base View\n<image>\n# Left-Wrist View\n<image>\n",
+   "view": "the Base View",
+   "frame": "the Base View",
+   "view2": "the Left-Wrist View"
+  },
+  "two_view_named": {
+   "share": 0.3,
+   "images": [
+    "base",
+    "wrist"
+   ],
+   "prefix": "# Base View\n<image>\n# Left-Wrist View\n<image>\n",
+   "view": "the Base View",
+   "frame": "the Base View",
+   "view2": "the Left-Wrist View"
+  },
+  "two_view_plain": {
+   "share": 0.2,
+   "images": [
+    "base",
+    "wrist"
+   ],
+   "prefix": "<image>\n<image>\n",
+   "view": "the first image",
+   "frame": "the first image",
+   "view2": "the second image"
+  },
+  "one_view": {
+   "share": 0.1,
+   "images": [
+    "base"
+   ],
+   "prefix": "<image>\n",
+   "view": "the image",
+   "frame": "this frame"
+  }
+ },
+ "box": {
+  "scale": 1000,
+  "decimals": 0,
+  "template": "({x1}, {y1}, {x2}, {y2})",
+  "hint": "(x1, y1, x2, y2)"
+ },
+ "record": {
+  "messages": "conversations",
+  "role": "from",
+  "content": "value",
+  "user": "human",
+  "assistant": "gpt"
+ },
+ "forbidden_answer_prefixes": [
+  "<cot"
+ ]
+}

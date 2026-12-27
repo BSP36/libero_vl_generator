@@ -1,0 +1,39 @@
+{
+ "name": "generic_messages",
+ "formats": {
+  "two": {
+   "share": 0.8,
+   "images": [
+    "base",
+    "wrist"
+   ],
+   "prefix": "<image>\n<image>\n",
+   "view": "the first image",
+   "frame": "the first image",
+   "view2": "the second image"
+  },
+  "one": {
+   "share": 0.2,
+   "images": [
+    "base"
+   ],
+   "prefix": "<image>\n",
+   "view": "the image",
+   "frame": "this frame"
+  }
+ },
+ "box": {
+  "scale": 1000,
+  "decimals": 0,
+  "template": "[{x1}, {y1}, {x2}, {y2}]",
+  "hint": "[x1, y1, x2, y2]"
+ },
+ "record": {
+  "messages": "messages",
+  "role": "role",
+  "content": "content",
+  "user": "user",
+  "assistant": "assistant"
+ },
+ "forbidden_answer_prefixes": []
+}

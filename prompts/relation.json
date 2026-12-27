@@ -1,0 +1,42 @@
+{
+ "qtype": "relation",
+ "placeholders": [
+  "noun",
+  "frame"
+ ],
+ "train": [
+  "In {frame}, on which thing can I find the {noun}? Point out its position in form of bounding box.",
+  "In {frame}, what is the {noun} resting on or in? Give the bounding box of that object.",
+  "What is the {noun} placed on in {frame}? Point out where that object is.",
+  "Which object supports the {noun} in {frame}? Provide its bounding box in format (x1, y1, x2, y2).",
+  "In {frame}, on top of or inside what is the {noun}? Locate that thing with a bounding box.",
+  "What is underneath the {noun} in {frame}, and where is it?",
+  "Looking at {frame}, tell me what the {noun} is sitting on and give its bounding box.",
+  "In {frame}, the {noun} rests on something; which thing is it and where is it located?",
+  "Identify the object holding up the {noun} in {frame} and give its bounding box (x1, y1, x2, y2).",
+  "Where has the {noun} been placed in {frame}? Name the thing it is on or in and locate it.",
+  "In {frame}, what is the {noun} standing on? Mark that object with a bounding box.",
+  "On or in which object does the {noun} lie in {frame}, and where is that object?",
+  "Find the surface or container the {noun} is on in {frame} and give its position.",
+  "What is the {noun} resting on in {frame}? Give the bounding box (x1, y1, x2, y2) of that object.",
+  "Could you tell me what the {noun} is sitting on in {frame} and where that object is?",
+  "I want to know what the {noun} is on or inside in {frame}. Please give the bounding box of that object.",
+  {"text": "Answer briefly: in {frame}, what is the {noun} on or in, and what is its bounding box?", "style": "short"},
+  {"text": "In {frame}, which object is the {noun} on or in? Answer with a full sentence that includes its bounding box.", "style": "sentence"},
+  "Which surface or container holds the {noun} in {frame}? Give its bounding box.",
+  "Find what the {noun} is placed on or in within {frame} and locate it with a bounding box.",
+  {"text": "Reply with only the object and its bounding box: what is the {noun} resting on in {frame}?", "style": "short"},
+  "{frame} shows the {noun}. What is it on or in, and where is that object?",
+  "Name the support of the {noun} in {frame} and give its bounding box (x1, y1, x2, y2).",
+  {"text": "What is supporting the {noun} in {frame}? Please answer in a full sentence with its bounding box.", "style": "sentence"},
+  "Using {frame}, what lies directly under the {noun}? Locate it with a bounding box.",
+  "Which thing in {frame} is the {noun} placed on or in? Point out that thing with a bounding box."
+ ],
+ "heldout": [
+  "In {frame}, the {noun} is sitting on or inside something; what is it, and what is its bounding box?",
+  "Tell me what is supporting the {noun} in {frame} and where that support is located.",
+  "Which thing is the {noun} lying on in {frame}? Point it out in form of bounding box (x1, y1, x2, y2).",
+  "What is the {noun} sitting on or in, as seen in {frame}? Give the bounding box of that object.",
+  "In {frame}, where is the thing that the {noun} rests on?"
+ ]
+}

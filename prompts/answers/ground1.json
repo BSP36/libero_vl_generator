@@ -1,0 +1,45 @@
+{
+ "qtype": "ground1",
+ "placeholders": [
+  "noun",
+  "b",
+  "pos",
+  "neighbour"
+ ],
+ "forced_slots": {
+  "explain": [
+   "pos"
+  ]
+ },
+ "styles": {
+  "sentence": [
+   "The {noun} is the object in {b}.",
+   "The {noun} is located at {b}.",
+   "The bounding box of the {noun} is {b}.",
+   "The {noun} is at {b}.",
+   "The {noun} can be found at {b}.",
+   "The {noun} occupies the box {b}."
+  ],
+  "short": [
+   "{b}"
+  ],
+  "explain": [
+   "The {noun} is at {b}, {pos} of {view}.",
+   "The {noun} is {pos} of {view}, at {b}.",
+   "The {noun} is at {b}, near the {neighbour}.",
+   "The {noun} is near the {neighbour}; its bounding box is {b}.",
+   "The {noun} is at {b}, {pos} of {view} and close to the {neighbour}.",
+   "Look {pos} of {view}: the {noun} is at {b}."
+  ],
+  "conversational": [
+   "I can see the {noun} at {b}.",
+   "It is at {b}.",
+   "Sure, the {noun} is at {b}.",
+   "You can find the {noun} at {b}.",
+   "Found it: the {noun} is at {b}.",
+   "The {noun} is right there at {b}.",
+   "It's {pos} of {view}, at {b}.",
+   "It's the one near the {neighbour}, at {b}."
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "qtype": "caption",
+ "placeholders": [
+  "view"
+ ],
+ "train": [
+  {
+   "text": "Provide a detailed description of everything in {view}.",
+   "style": "explain"
+  },
+  {
+   "text": "Describe {view} in detail.",
+   "style": "explain"
+  },
+  "Write a descriptive caption for {view}.",
+  "What can you see in {view}? Describe the scene.",
+  {
+   "text": "List everything in front of the robot in {view} and say where the objects are.",
+   "style": "explain"
+  },
+  {
+   "text": "Give a detailed account of the scene shown in {view}.",
+   "style": "explain"
+  },
+  {
+   "text": "Describe the objects in {view} and how they are arranged.",
+   "style": "explain"
+  },
+  "What does {view} show?",
+  {
+   "text": "Write a few sentences describing the contents of {view}.",
+   "style": "explain"
+  },
+  "Explain what is happening in {view}.",
+  "Summarize the scene in {view}, mentioning every visible object.",
+  "Tell me about the objects and the robot arm in {view}.",
+  "Describe the scene in {view}, from left to right.",
+  "Please describe the scene in {view}.",
+  {
+   "text": "Describe {view} in one short sentence.",
+   "style": "short"
+  },
+  {
+   "text": "What is in {view}? Give a detailed description.",
+   "style": "explain"
+  },
+  "Could you write a caption for {view} that mentions every object?",
+  {
+   "text": "I would like a detailed description of {view}.",
+   "style": "explain"
+  },
+  {
+   "text": "Describe everything in {view} using full sentences.",
+   "style": "sentence"
+  },
+  {
+   "text": "Briefly list the objects you can see in {view}.",
+   "style": "short"
+  },
+  "Take a look at {view} and describe what you see.",
+  {
+   "text": "Give a description of {view}, including where each object is.",
+   "style": "explain"
+  },
+  {
+   "text": "How does the scene in {view} look? Answer in complete sentences.",
+   "style": "sentence"
+  },
+  {
+   "text": "Explain the layout of the objects in {view}.",
+   "style": "explain"
+  },
+  {
+   "text": "Give a short caption for {view}.",
+   "style": "short"
+  },
+  {
+   "text": "Write a detailed caption for {view}, covering the objects and the robot arm.",
+   "style": "explain"
+  },
+  {
+   "text": "Can you give a detailed description of {view}?",
+   "style": "explain"
+  }
+ ],
+ "heldout": [
+  "Could you describe everything that is visible in {view}?",
+  "Caption {view} with a detailed description.",
+  "Give me a full description of the scene in {view}.",
+  "Tell me what you see in {view}, in detail.",
+  "Write a description of all the objects in {view}."
+ ]
+}

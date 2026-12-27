@@ -1,0 +1,40 @@
+{
+ "qtype": "ground_gripper",
+ "placeholders": [
+  "b",
+  "pos",
+  "held"
+ ],
+ "forced_slots": {
+  "explain": [
+   "pos"
+  ]
+ },
+ "styles": {
+  "sentence": [
+   "The robot gripper is the object in {b}.",
+   "The robot gripper is located at {b}.",
+   "The bounding box of the robot gripper is {b}.",
+   "The robot gripper is at {b}.",
+   "The gripper can be found at {b}."
+  ],
+  "short": [
+   "{b}"
+  ],
+  "explain": [
+   "The robot gripper is at {b}, {pos} of {view}.",
+   "The robot gripper is {pos} of {view}, at {b}.",
+   "The robot gripper is at {b}, holding {held}.",
+   "The robot gripper is holding {held}; its bounding box is {b}.",
+   "The gripper is {pos} of {view} and is holding {held}; it is at {b}."
+  ],
+  "conversational": [
+   "I can see the robot gripper at {b}.",
+   "It is at {b}.",
+   "Sure, the gripper is at {b}.",
+   "The gripper is right there at {b}.",
+   "It's {pos} of {view}, at {b}.",
+   "It is at {b}, holding {held}."
+  ]
+ }
+}

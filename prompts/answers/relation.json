@@ -1,0 +1,100 @@
+{
+ "qtype": "relation",
+ "placeholders": [
+  "noun",
+  "prep",
+  "support",
+  "owner",
+  "b_y",
+  "b",
+  "pos_y",
+  "ground"
+ ],
+ "styles": {
+  "sentence": {
+   "support": [
+    "{prep} the {support}, which is at {b_y}.",
+    "The {noun} is {prep} the {support}, which is at {b_y}.",
+    "{prep} the {support} at {b_y}.",
+    "The {noun} is {prep} the {support} at {b_y}.",
+    "It is {prep} the {support}, which is located at {b_y}.",
+    "You can find the {noun} {prep} the {support}, at {b_y}."
+   ],
+   "ground": [
+    "On the {ground}.",
+    "The {noun} is on the {ground}.",
+    "It is on the {ground}.",
+    "The {noun} is directly on the {ground}.",
+    "The {noun} is resting on the {ground}."
+   ],
+   "region": [
+    "{prep} the {support}; the {owner} is at {b_y}.",
+    "The {noun} is {prep} the {support}; the {owner} is at {b_y}.",
+    "{prep} the {support}. The {owner} is at {b_y}.",
+    "The {noun} is {prep} the {support}, and the {owner} is at {b_y}.",
+    "It is {prep} the {support}; the {owner} is located at {b_y}.",
+    "You can find the {noun} {prep} the {support}; the {owner} is at {b_y}."
+   ]
+  },
+  "short": {
+   "support": [
+    "The {support}, at {b_y}.",
+    "{prep} the {support}, {b_y}."
+   ],
+   "ground": [
+    "The {ground}.",
+    "On the {ground}."
+   ],
+   "region": [
+    "The {support}; the {owner} is at {b_y}.",
+    "{prep} the {support}; {owner} at {b_y}."
+   ]
+  },
+  "explain": {
+   "support": [
+    "The {noun} at {b} is {prep} the {support}, which is at {b_y}.",
+    "The {noun} is {prep} the {support}; the {support} is at {b_y}, {pos_y} of {view}.",
+    "{prep} the {support}, which is {pos_y} of {view} at {b_y}.",
+    "The {noun} is {prep} the {support}, and the {support} is at {b_y}.",
+    "The {noun}, at {b}, is {prep} the {support}; the box of the {support} is {b_y}."
+   ],
+   "ground": [
+    "The {noun} is on the {ground}; it does not touch any other object.",
+    "On the {ground}: the {noun} at {b} touches nothing but the {ground}.",
+    "The {noun} rests directly on the {ground}, not on or in another object.",
+    "Nothing else supports the {noun}; it is on the {ground} at {b}.",
+    "It is on the {ground}, with no other object under it."
+   ],
+   "region": [
+    "The {noun} at {b} is {prep} the {support}; the {owner} is at {b_y}.",
+    "The {noun} is {prep} the {support}; the {owner} is at {b_y}, {pos_y} of {view}.",
+    "{prep} the {support}; the {owner} is {pos_y} of {view} at {b_y}.",
+    "The {noun}, at {b}, is {prep} the {support}; the box of the {owner} is {b_y}.",
+    "The {noun} is {prep} the {support}, and the whole {owner} is at {b_y}."
+   ]
+  },
+  "conversational": {
+   "support": [
+    "It's {prep} the {support}, at {b_y}.",
+    "You'll find it {prep} the {support}, which is at {b_y}.",
+    "Look {prep} the {support} at {b_y}.",
+    "Sure, the {noun} is {prep} the {support}, at {b_y}.",
+    "It's sitting {prep} the {support}, which is {pos_y} of {view} at {b_y}."
+   ],
+   "ground": [
+    "It's just on the {ground}.",
+    "It's sitting right on the {ground}.",
+    "Sure, the {noun} is simply on the {ground}.",
+    "Just the {ground}; nothing else is under it.",
+    "That one is simply on the {ground}."
+   ],
+   "region": [
+    "It's {prep} the {support}; the {owner} is at {b_y}.",
+    "You'll find it {prep} the {support}; the {owner} is at {b_y}.",
+    "Look {prep} the {support}; the {owner} is at {b_y}.",
+    "Sure, the {noun} is {prep} the {support}; the {owner} is at {b_y}.",
+    "It's {prep} the {support}, and the {owner} is {pos_y} of {view} at {b_y}."
+   ]
+  }
+ }
+}

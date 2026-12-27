@@ -1,0 +1,41 @@
+{
+ "qtype": "ground_gripper",
+ "placeholders": [
+  "view"
+ ],
+ "train": [
+  "Where is the robot gripper in {view}? Please provide the bounding box in format (x1, y1, x2, y2).",
+  "Locate the robot gripper in {view} and give its bounding box as (x1, y1, x2, y2).",
+  "What is the bounding box of the gripper in {view}?",
+  "Find the robot's gripper in {view}.",
+  "In {view}, where is the gripper of the robot arm?",
+  "Give the box of the robot gripper in {view} in format (x1, y1, x2, y2).",
+  "Show me where the robot gripper is in {view}.",
+  "Which region of {view} contains the robot gripper?",
+  "Point out the gripper at the end of the robot arm in {view} with a bounding box.",
+  "Where is the robot hand in {view}?",
+  "In {view}, where can the robot gripper be found? Answer with its bounding box.",
+  "Please give the bounding box of the robot gripper in {view}.",
+  {"text": "Where is the robot gripper in {view}? Reply with the bounding box only.", "style": "short"},
+  "Give me the (x1, y1, x2, y2) box for the gripper in {view}.",
+  "I need the bounding box of the robot's gripper in {view}.",
+  "Could you tell me where the robot gripper is in {view}?",
+  "Mark the robot gripper in {view} with a bounding box (x1, y1, x2, y2).",
+  {"text": "Where is the robot gripper in {view}? Answer with a full sentence.", "style": "sentence"},
+  {"text": "Give the bounding box of the robot gripper in {view} and say where it is in the image.", "style": "explain"},
+  {"text": "Just give me the bounding box of the gripper in {view}.", "style": "short"},
+  "What are the coordinates of the robot gripper in {view}? Use the format (x1, y1, x2, y2).",
+  "{view} shows the robot arm. Where is its gripper?",
+  {"text": "Locate the gripper in {view}: give its bounding box and say which part of the image it is in.", "style": "explain"},
+  "Using {view}, find the gripper at the end of the robot arm and give its bounding box.",
+  {"text": "In {view}, where is the robot gripper? Please answer in a full sentence with its bounding box.", "style": "sentence"},
+  "Which part of {view} does the robot gripper occupy? Give the bounding box."
+ ],
+ "heldout": [
+  "Please mark the location of the robot gripper in {view} using a bounding box in format (x1, y1, x2, y2).",
+  "Tell me the position of the robot gripper in {view}.",
+  "Report the bounding box that encloses the robot's gripper in {view}.",
+  "Give the position of the robot gripper in {view} as a bounding box.",
+  "Can you find the gripper of the robot in {view}?"
+ ]
+}

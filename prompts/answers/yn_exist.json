@@ -1,0 +1,78 @@
+{
+ "qtype": "yn_exist",
+ "placeholders": [
+  "noun",
+  "b",
+  "count",
+  "where",
+  "scene",
+  "visible"
+ ],
+ "weights": {
+  "sentence": 20,
+  "short": 15,
+  "explain": 35,
+  "conversational": 30
+ },
+ "styles": {
+  "sentence": {
+   "yes": [
+    "Yes.",
+    "Yes, there is a {noun} in {view}.",
+    "Yes, that is right.",
+    "Yes, I can see a {noun}.",
+    "Yes, there is."
+   ],
+   "no": [
+    "No.",
+    "No, there is not.",
+    "No, that is not right.",
+    "No, there is no {noun} in {view}.",
+    "No, I cannot see one."
+   ]
+  },
+  "short": {
+   "yes": [
+    "Yes.",
+    "Yes"
+   ],
+   "no": [
+    "No.",
+    "No"
+   ]
+  },
+  "explain": {
+   "yes": [
+    "Yes, there is a {noun} at {b}.",
+    "Yes, the {noun} is at {b} in {view}.",
+    "Yes, there is a {noun} {where}.",
+    "Yes, the {noun} is {where}, at {b}.",
+    "Yes, I can see {count} in {view}.",
+    "Yes, there is a {noun} in this {scene} scene, at {b}.",
+    "Yes, I can see a {noun} in {view}."
+   ],
+   "no": [
+    "No, there is no {noun} in this {scene} scene.",
+    "No. In {view} I can see {visible}, but no {noun}.",
+    "No, there is no {noun} in the scene; I can see {visible}.",
+    "No, this {scene} scene has no {noun}.",
+    "No, there is no {noun} in the scene."
+   ]
+  },
+  "conversational": {
+   "yes": [
+    "Yes, there is a {noun} right at {b}.",
+    "Yes, you can find the {noun} {where}.",
+    "Yes, the {noun} is right there at {b}.",
+    "Yes, I can see {count} here.",
+    "Yes, there is a {noun} {where} in this {scene} scene."
+   ],
+   "no": [
+    "No, I can see {visible}, but there is no {noun}.",
+    "No, there is no {noun} anywhere in this {scene} scene.",
+    "No, there is no {noun} here; I see {visible}.",
+    "No, a {noun} is not part of this {scene} scene."
+   ]
+  }
+ }
+}

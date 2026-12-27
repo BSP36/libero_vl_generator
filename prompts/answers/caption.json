@@ -1,0 +1,38 @@
+{
+ "qtype": "caption",
+ "placeholders": [
+  "a_surface",
+  "surface",
+  "be",
+  "items",
+  "items_lr",
+  "rest"
+ ],
+ "styles": {
+  "sentence": [
+   "A robot arm is above {a_surface}. On the {surface} there {be} {items}.{rest}",
+   "The scene shows a robot arm above {a_surface} with {items}.{rest}",
+   "On the {surface} below a robot arm there {be} {items}.{rest}",
+   "There {be} {items} on the {surface}, with a robot arm above.{rest}",
+   "In {view}, a robot arm is above {a_surface}, and there {be} {items} on the {surface}.{rest}"
+  ],
+  "short": [
+   "{items}.",
+   "A robot arm above {a_surface} with {items}."
+  ],
+  "explain": [
+   "From left to right, there {be} {items_lr} on the {surface} under a robot arm.{rest}",
+   "{view} shows a robot arm above {a_surface}; from left to right the {surface} has {items_lr}.{rest}",
+   "Left to right on the {surface}: {items_lr}, with a robot arm above.{rest}",
+   "Under the robot arm, from left to right, the {surface} has {items_lr}.{rest}",
+   "Seen from left to right, {items_lr} {be} on the {surface}, below a robot arm.{rest}"
+  ],
+  "conversational": [
+   "I can see a robot arm above {a_surface} with {items}.{rest}",
+   "In {view} there's a robot arm over {a_surface}, and I can see {items}.{rest}",
+   "Sure. There {be} {items} on the {surface}, under a robot arm.{rest}",
+   "Here's what I see: a robot arm over {a_surface} with {items}.{rest}",
+   "Looking at {view}, I see {items} on the {surface}, with a robot arm over it.{rest}"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "qtype": "yn_pred",
+ "placeholders": [
+  "x",
+  "prep",
+  "y"
+ ],
+ "train": [
+  "Is the {x} {prep} the {y}? Answer yes or no.",
+  "Is the {x} currently {prep} the {y}? Please answer yes or no.",
+  "Is it true that the {x} is {prep} the {y}?",
+  "Right now, is the {x} {prep} the {y}? Reply with yes or no.",
+  "Does the {x} sit {prep} the {y}?",
+  "Looking at the scene, is the {x} {prep} the {y}? Answer yes or no.",
+  "Is the {x} sitting {prep} the {y}?",
+  "Check whether the {x} is {prep} the {y} and answer yes or no.",
+  "Would you say the {x} is {prep} the {y}?",
+  "Yes or no: is the {x} {prep} the {y}?",
+  "From what you can see, is the {x} {prep} the {y}?",
+  "At this moment, is the {x} located {prep} the {y}? Answer with yes or no.",
+  "Is the {x} resting {prep} the {y}?",
+  "Can you tell whether the {x} is {prep} the {y}? Answer yes or no.",
+  {"text": "Is the {x} {prep} the {y} right now? Answer in one word.", "style": "short"},
+  {"text": "Tell me whether the {x} is {prep} the {y}, and briefly say why.", "style": "explain"},
+  "Do you think the {x} is {prep} the {y}? Please answer yes or no.",
+  {"text": "Answer with a full sentence: is the {x} {prep} the {y}?", "style": "sentence"},
+  "I want to know if the {x} is {prep} the {y}. Answer yes or no.",
+  "In the scene, is the {x} {prep} the {y} or not?",
+  {"text": "Reply with yes or no only: is the {x} {prep} the {y}?", "style": "short"},
+  {"text": "Could you check if the {x} is {prep} the {y}? Answer yes or no and say why.", "style": "explain"},
+  "Please confirm whether the {x} is {prep} the {y}. Answer yes or no.",
+  {"text": "Is it the case that the {x} is {prep} the {y}? Answer in a full sentence.", "style": "sentence"},
+  "As things stand, is the {x} {prep} the {y}?",
+  "Would it be correct to say that the {x} is {prep} the {y}? Answer yes or no."
+ ],
+ "heldout": [
+  "Tell me with a yes or no whether the {x} is {prep} the {y}.",
+  "Is the {x} found {prep} the {y} at the moment?",
+  "Is the {x} lying {prep} the {y}? Just say yes or no.",
+  "Is the {x} {prep} the {y} in the current scene? Please say yes or no.",
+  "Could you tell me if the {x} is {prep} the {y}?"
+ ]
+}

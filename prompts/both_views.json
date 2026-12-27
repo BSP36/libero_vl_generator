@@ -1,0 +1,41 @@
+{
+ "qtype": "both_views",
+ "placeholders": [
+  "view",
+  "view2"
+ ],
+ "train": [
+  "Which objects are visible in both {view} and {view2}?",
+  "List every object that can be seen in both {view} and {view2}.",
+  "What objects appear in {view} and also in {view2}?",
+  "Name the objects that are shown in both {view} and {view2}.",
+  "Which things can I see in {view2} as well as in {view}?",
+  "List the objects that {view} and {view2} have in common.",
+  "Compare {view} with {view2}: which objects are visible in both?",
+  "What objects are captured by both {view} and {view2}?",
+  "Tell me which objects show up in both {view} and {view2}.",
+  "Looking at {view} and {view2}, which objects appear in each of them?",
+  "Which of the objects in {view} can also be seen in {view2}?",
+  "Please list the objects that are visible in both {view} and {view2}.",
+  {"text": "Which objects appear in both {view} and {view2}? Just list their names.", "style": "short"},
+  "What can be seen in {view} as well as in {view2}?",
+  "I would like to know which objects are in both {view} and {view2}.",
+  "Could you name every object that appears in {view} and in {view2}?",
+  {"text": "Which objects can be seen in both {view} and {view2}? Answer with a full sentence.", "style": "sentence"},
+  "Of the objects in {view2}, which ones are also visible in {view}?",
+  "{view} and {view2} show some of the same things. Which objects are in both?",
+  {"text": "Give only the names of the objects seen in both {view} and {view2}.", "style": "short"},
+  "Find the objects that both {view} and {view2} capture.",
+  "Are there objects visible in both {view} and {view2}? If so, which ones?",
+  "Which objects does {view2} share with {view}?",
+  {"text": "Tell me in a full sentence which objects are visible in both {view} and {view2}.", "style": "sentence"},
+  "Looking at {view} and then at {view2}, what objects do you see in both?"
+ ],
+ "heldout": [
+  "Give me the list of objects that are visible in {view} and in {view2} at the same time.",
+  "Which objects do {view} and {view2} both show?",
+  "List the items present in both {view} and {view2}.",
+  "What objects can be found in both {view} and {view2}?",
+  "Name everything that is visible in {view2} and also in {view}."
+ ]
+}

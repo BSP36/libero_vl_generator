@@ -1,0 +1,42 @@
+{
+ "qtype": "groundN",
+ "placeholders": [
+  "plural",
+  "view"
+ ],
+ "train": [
+  "What are the bounding boxes for the {plural} in {view}?",
+  "Locate all the {plural} in {view}.",
+  "Give the bounding box of every one of the {plural} in {view}.",
+  "Where are the {plural} in {view}? List a bounding box (x1, y1, x2, y2) for each.",
+  "Find each of the {plural} in {view}.",
+  "In {view}, which regions contain the {plural}?",
+  "Show me where all the {plural} are in {view}, one bounding box per object.",
+  "List the positions of the {plural} in {view}.",
+  "Point out every instance of the {plural} in {view} with bounding boxes.",
+  "In {view}, where can I find the {plural}?",
+  "Output one box in format (x1, y1, x2, y2) for each of the {plural} visible in {view}.",
+  "How are the {plural} spread across {view}? Give their locations.",
+  "Please give the bounding boxes of all the {plural} in {view}.",
+  {"text": "Where are the {plural} in {view}? Reply with the bounding boxes only.", "style": "short"},
+  "Give me an (x1, y1, x2, y2) box for each of the {plural} in {view}.",
+  "I need the bounding boxes of the {plural} in {view}.",
+  "Could you find all the {plural} in {view}?",
+  "Mark each of the {plural} in {view} with a bounding box (x1, y1, x2, y2).",
+  {"text": "Where are the {plural} in {view}? Answer with a full sentence.", "style": "sentence"},
+  {"text": "Give the bounding boxes of the {plural} in {view} and say how many there are.", "style": "explain"},
+  {"text": "Just list the bounding boxes of the {plural} in {view}.", "style": "short"},
+  "What are the coordinates of each of the {plural} in {view}? Use the format (x1, y1, x2, y2).",
+  "Where can the {plural} be seen in {view}? Give a bounding box for each one.",
+  "Using {view}, locate every one of the {plural} and give their bounding boxes.",
+  {"text": "In {view}, where are the {plural}? Please answer in a full sentence with their bounding boxes.", "style": "sentence"},
+  "Which parts of {view} contain the {plural}? Give one bounding box per object."
+ ],
+ "heldout": [
+  "Mark all of the {plural} in {view} with bounding boxes.",
+  "Where do the {plural} appear in {view}? Give each position in format (x1, y1, x2, y2).",
+  "Tell me the locations of all the {plural} in {view}.",
+  "Give the positions of all the {plural} in {view} as bounding boxes.",
+  "Can you show me each of the {plural} in {view}?"
+ ]
+}

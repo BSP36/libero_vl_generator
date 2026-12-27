@@ -1,0 +1,75 @@
+{
+ "qtype": "yn_left",
+ "placeholders": [
+  "x",
+  "y",
+  "b_x",
+  "b_y"
+ ],
+ "weights": {
+  "sentence": 20,
+  "short": 15,
+  "explain": 35,
+  "conversational": 30
+ },
+ "styles": {
+  "sentence": {
+   "yes": [
+    "Yes.",
+    "Yes, the {x} is to the left of the {y}.",
+    "Yes, that is right.",
+    "Yes, that is correct.",
+    "Yes, the {x} is further left than the {y}."
+   ],
+   "no": [
+    "No.",
+    "No, the {x} is not to the left of the {y}.",
+    "No, that is not right.",
+    "No, that is not correct.",
+    "No, the {x} is not left of the {y}."
+   ]
+  },
+  "short": {
+   "yes": [
+    "Yes.",
+    "Yes"
+   ],
+   "no": [
+    "No.",
+    "No"
+   ]
+  },
+  "explain": {
+   "yes": [
+    "Yes, the {x} at {b_x} is to the left of the {y} at {b_y}.",
+    "Yes. The {x} is at {b_x} and the {y} is further right, at {b_y}.",
+    "Yes, the {x} is at {b_x}, left of the {y} at {b_y}.",
+    "Yes, the {y} at {b_y} is to the right of the {x}.",
+    "Yes, the {x} is to the left of the {y}."
+   ],
+   "no": [
+    "No, the {x} is to the right of the {y}.",
+    "No, the {x} at {b_x} is to the right of the {y} at {b_y}.",
+    "No. The {x} is at {b_x}, to the right of the {y} at {b_y}.",
+    "No, the {y} at {b_y} is to the left of the {x} at {b_x}.",
+    "No, it is the other way around: the {x} is to the right of the {y}."
+   ]
+  },
+  "conversational": {
+   "yes": [
+    "Yes, the {x} at {b_x} sits left of the {y}.",
+    "Yes, looking at {view}, the {x} is left of the {y} at {b_y}.",
+    "Yes, you will find the {x} at {b_x}, to the left of the {y}.",
+    "Yes, the {x} is on the left side of the {y} at {b_y}.",
+    "Yes, the {x} at {b_x} is further left than the {y} at {b_y}."
+   ],
+   "no": [
+    "No, the {x} at {b_x} is actually to the right of the {y} at {b_y}.",
+    "No, the {x} at {b_x} is to the right of the {y}.",
+    "No, it is the other way around; the {y} at {b_y} is the one on the left.",
+    "No, the {x} is further right than the {y} at {b_y}.",
+    "No, the {x} sits right of the {y} at {b_y}."
+   ]
+  }
+ }
+}

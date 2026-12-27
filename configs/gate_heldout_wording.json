@@ -1,0 +1,17 @@
+{
+ "name": "gate_heldout_wording",
+ "source": "libero_vl_gate",
+ "prefix": "gate",
+ "formats": [
+  "two_view_intro",
+  "two_view_plain"
+ ],
+ "wording": "heldout",
+ "quota": {
+  "ground1": 50,
+  "ground1_ego": 50,
+  "ground_gripper": 50,
+  "both_views": 50
+ },
+ "note": "Held-out measurement set: render episodes that are in no training set into their own --out, then `build_vl.py --stage gate --gate-config` this file. 50 questions of each listed type, heldout wordings only; every question is written in formats two_view_intro and two_view_plain with the same wording (meta.prompt_format tells them apart)."
+}

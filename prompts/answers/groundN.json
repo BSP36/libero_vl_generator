@@ -1,0 +1,43 @@
+{
+ "qtype": "groundN",
+ "placeholders": [
+  "plural",
+  "list",
+  "boxes",
+  "boxes_c",
+  "n",
+  "boxes_pos"
+ ],
+ "forced_slots": {
+  "explain": [
+   "n"
+  ]
+ },
+ "styles": {
+  "sentence": [
+   "The {plural} are found in the following regions:\n{list}.",
+   "The {plural} are at {boxes}.",
+   "There are {n} {plural}, at {boxes}.",
+   "The {n} {plural} are located at {boxes}.",
+   "The bounding boxes of the {plural} are {boxes}.",
+   "The {plural} can be found at {boxes}."
+  ],
+  "short": [
+   "{boxes_c}"
+  ],
+  "explain": [
+   "There are {n} {plural} in {view}; from left to right they are at {boxes}.",
+   "I count {n} {plural} in {view}: {boxes}, from left to right.",
+   "There are {n} {plural}: {boxes_pos}.",
+   "{view} shows {n} {plural}, {boxes_pos}.",
+   "From left to right, the {n} {plural} are at {boxes}."
+  ],
+  "conversational": [
+   "I can see {n} {plural}, at {boxes}.",
+   "Sure, the {plural} are at {boxes}.",
+   "There are {n} of them: {boxes}.",
+   "They are at {boxes}.",
+   "I found {n} {plural}: {boxes_pos}."
+  ]
+ }
+}

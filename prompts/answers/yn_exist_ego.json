@@ -1,0 +1,80 @@
+{
+ "qtype": "yn_exist_ego",
+ "placeholders": [
+  "noun",
+  "b",
+  "where",
+  "scene_noun",
+  "absent_noun",
+  "scene",
+  "visible2"
+ ],
+ "weights": {
+  "sentence": 20,
+  "short": 15,
+  "explain": 35,
+  "conversational": 30
+ },
+ "styles": {
+  "sentence": {
+   "yes": [
+    "Yes.",
+    "Yes, the {noun} is visible in {view2}.",
+    "Yes, that is right.",
+    "Yes, I can see the {noun} in {view2}.",
+    "Yes, it is visible."
+   ],
+   "no": [
+    "No.",
+    "No, the {noun} is not visible in {view2}.",
+    "No, that is not right.",
+    "No, I cannot see the {noun} in {view2}.",
+    "No, it is not visible."
+   ]
+  },
+  "short": {
+   "yes": [
+    "Yes.",
+    "Yes"
+   ],
+   "no": [
+    "No.",
+    "No"
+   ]
+  },
+  "explain": {
+   "yes": [
+    "Yes, the {noun} is at {b} in {view2}.",
+    "Yes, in {view2} the {noun} is at {b}.",
+    "Yes, the {noun} is visible in {view2}; it is {where}.",
+    "Yes, I can see the {noun} {where} in {view2}.",
+    "Yes, the {noun} appears at {b} in {view2}.",
+    "Yes, the {noun} can be seen in {view2}."
+   ],
+   "no": [
+    "No, the {scene_noun} is not visible in {view2}; it is {where}.",
+    "No, the {scene_noun} is in the scene but not visible in {view2}.",
+    "No. In {view2} I can see {visible2}, but not the {scene_noun}.",
+    "No, there is no {absent_noun} in the scene.",
+    "No, there is no {absent_noun} in this {scene} scene.",
+    "No. In {view2} I can see {visible2}, and there is no {absent_noun} in the scene.",
+    "No, the {noun} does not appear in {view2}."
+   ]
+  },
+  "conversational": {
+   "yes": [
+    "Yes, the {noun} is right there at {b}.",
+    "Yes, I can see it at {b} in {view2}.",
+    "Yes, I can see it {where}.",
+    "Yes, the {noun} shows up at {b}."
+   ],
+   "no": [
+    "No, the {scene_noun} is out of view in {view2}; it is {where}.",
+    "No, the {scene_noun} is not in {view2}, but it is in the scene.",
+    "No, I can see {visible2} in {view2}, but not the {scene_noun}.",
+    "No, there is no {absent_noun} anywhere in the scene.",
+    "No, I can see {visible2} there, but there is no {absent_noun} in the scene."
+   ]
+  }
+ }
+}

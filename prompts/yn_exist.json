@@ -1,0 +1,41 @@
+{
+ "qtype": "yn_exist",
+ "placeholders": [
+  "noun",
+  "view"
+ ],
+ "train": [
+  "Is there a {noun} in {view}? Answer yes or no.",
+  "Can you see the {noun} in {view}? Answer yes or no.",
+  "Does {view} contain the {noun}?",
+  "Is the {noun} present in {view}? Please answer yes or no.",
+  "In {view}, is there any {noun}?",
+  "Yes or no: does the {noun} appear in {view}?",
+  "Is the {noun} visible anywhere in {view}?",
+  "Looking at {view}, can the {noun} be found? Reply with yes or no.",
+  "Does the scene in {view} include the {noun}?",
+  "Check {view} for the {noun} and answer yes or no.",
+  "Is any {noun} shown in {view}?",
+  "Do you see a {noun} in {view}? Answer yes or no.",
+  {"text": "Is there a {noun} in {view}? Answer in one word.", "style": "short"},
+  {"text": "Can you find a {noun} in {view}? Answer yes or no and briefly explain.", "style": "explain"},
+  "Please check whether {view} shows a {noun}. Answer yes or no.",
+  "I'm looking for the {noun}. Can you see it in {view}?",
+  {"text": "Answer with a full sentence: is there a {noun} in {view}?", "style": "sentence"},
+  "Does a {noun} appear anywhere in {view}? Answer yes or no.",
+  {"text": "Reply with yes or no only: is the {noun} in {view}?", "style": "short"},
+  "Would you say there is a {noun} in {view}?",
+  {"text": "Tell me whether the {noun} can be seen in {view}, and briefly explain.", "style": "explain"},
+  "Can a {noun} be found in {view}? Please answer yes or no.",
+  "Is a {noun} among the objects in {view}?",
+  {"text": "Tell me in a full sentence whether there is a {noun} in {view}.", "style": "sentence"},
+  "Any {noun} in {view}? Answer yes or no."
+ ],
+ "heldout": [
+  "Tell me with a yes or no whether the {noun} is in {view}.",
+  "Does the {noun} show up in {view}?",
+  "Is there any {noun} to be seen in {view}? Just say yes or no.",
+  "Can you spot a {noun} in {view}? Answer yes or no.",
+  "Is a {noun} visible in {view}?"
+ ]
+}

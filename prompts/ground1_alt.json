@@ -1,0 +1,42 @@
+{
+ "qtype": "ground1_alt",
+ "placeholders": [
+  "noun",
+  "frame"
+ ],
+ "train": [
+  "In {frame}, what is the position of the {noun}?",
+  "In {frame}, what is the position of the {noun}? Give it as a bounding box.",
+  "What is the location of the {noun} in {frame}?",
+  "Where exactly is the {noun} positioned in {frame}? Use a bounding box (x1, y1, x2, y2).",
+  "Identify the position of the {noun} in {frame}.",
+  "In {frame}, give the bounding box of the {noun}.",
+  "Describe the position of the {noun} in {frame} with a bounding box.",
+  "Locate the {noun} in {frame}.",
+  "Looking at {frame}, where would I find the {noun}? Answer in format (x1, y1, x2, y2).",
+  "Where in {frame} is the {noun}?",
+  "Give me the coordinates of the {noun} in {frame} as a bounding box.",
+  "Where has the {noun} ended up in {frame}?",
+  "Please give the bounding box of the {noun} in {frame}.",
+  {"text": "What is the position of the {noun} in {frame}? Reply with the bounding box only.", "style": "short"},
+  "Give me the (x1, y1, x2, y2) box for the {noun} in {frame}.",
+  "I would like the bounding box of the {noun} in {frame}.",
+  "Could you tell me the location of the {noun} in {frame}?",
+  "Mark the position of the {noun} in {frame} with a bounding box (x1, y1, x2, y2).",
+  {"text": "What is the position of the {noun} in {frame}? Answer with a full sentence.", "style": "sentence"},
+  {"text": "Give the bounding box of the {noun} in {frame} and say where it is in the image.", "style": "explain"},
+  {"text": "Just give me the box of the {noun} in {frame} as (x1, y1, x2, y2).", "style": "short"},
+  "What are the coordinates of the {noun} in {frame}? Use the format (x1, y1, x2, y2).",
+  {"text": "Find the position of the {noun} in {frame}: give its bounding box and say which part of the image it is in.", "style": "explain"},
+  "Where is the {noun} positioned in {frame}?",
+  {"text": "Using {frame}, where is the {noun} located? Please answer in a full sentence with its bounding box.", "style": "sentence"},
+  "Which part of {frame} is the {noun} in? Give the bounding box."
+ ],
+ "heldout": [
+  "In {frame}, could you tell me the bounding box of the {noun}?",
+  "At what position does the {noun} sit in {frame}? Reply with (x1, y1, x2, y2).",
+  "Find out where the {noun} is in {frame}.",
+  "Give the position of the {noun} in {frame} as a bounding box.",
+  "Where can the {noun} be seen in {frame}?"
+ ]
+}

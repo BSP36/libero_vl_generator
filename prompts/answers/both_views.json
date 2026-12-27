@@ -1,0 +1,75 @@
+{
+ "qtype": "both_views",
+ "placeholders": [
+  "names",
+  "n",
+  "pos"
+ ],
+ "styles": {
+  "sentence": {
+   "none": [
+    "No object is visible in both views.",
+    "There is no object visible in both views.",
+    "None of the objects appears in both views.",
+    "No object can be seen in both {view} and {view2}."
+   ],
+   "one": [
+    "The object visible in both views is {names}.",
+    "Only {names} is visible in both views.",
+    "{names} is the only object visible in both views.",
+    "The only object seen in both {view} and {view2} is {names}."
+   ],
+   "list": [
+    "The objects visible in both views are {names}.",
+    "{names} are visible in both views.",
+    "Both views show {names}.",
+    "The objects seen in both {view} and {view2} are {names}."
+   ]
+  },
+  "short": {
+   "none": [
+    "None."
+   ],
+   "one": [
+    "{names}."
+   ],
+   "list": [
+    "{names}."
+   ]
+  },
+  "explain": {
+   "none": [
+    "No object is visible in both views; none of the objects in {view2} can be seen in {view}.",
+    "None: no object appears in both {view} and {view2}.",
+    "There is no object in common between {view} and {view2}."
+   ],
+   "one": [
+    "Only {names} appears in both views; in {view} it is {pos}.",
+    "{names} is visible in {view} and in {view2}; no other object is in both.",
+    "Just one: {names}, which is {pos} of {view}."
+   ],
+   "list": [
+    "{n} objects are visible in both views; from left to right in {view} they are {names}.",
+    "{view} and {view2} both show {n} objects; from left to right in {view}, they are {names}.",
+    "From left to right in {view}, the {n} objects that also appear in {view2} are {names}."
+   ]
+  },
+  "conversational": {
+   "none": [
+    "I don't see any object in both views.",
+    "None, actually; no object shows up in both views.",
+    "There isn't one; no object is in both views."
+   ],
+   "one": [
+    "I can see {names} in both views.",
+    "Just {names}.",
+    "Only {names} shows up in both views."
+   ],
+   "list": [
+    "I can see {names} in both views.",
+    "Those would be {names}.",
+    "I can spot {names} in both of them."
+   ]
+  }
+ }
+}

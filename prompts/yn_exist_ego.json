@@ -1,0 +1,42 @@
+{
+ "qtype": "yn_exist_ego",
+ "placeholders": [
+  "noun",
+  "view2"
+ ],
+ "train": [
+  "Is the {noun} visible in {view2}? Answer yes or no.",
+  "Can you see the {noun} in {view2}? Answer yes or no.",
+  "Does {view2} show the {noun}?",
+  "Is the {noun} present in {view2}? Please answer yes or no.",
+  "In {view2}, is there any {noun}?",
+  "Yes or no: does the {noun} appear in {view2}?",
+  "Is the {noun} in sight in {view2}?",
+  "Looking at {view2}, can the {noun} be found? Reply with yes or no.",
+  "Does the {noun} show up in {view2}?",
+  "Check {view2} for the {noun} and answer yes or no.",
+  "Can the {noun} be seen in {view2} at all?",
+  "Do you see the {noun} in {view2}? Answer yes or no.",
+  {"text": "Is the {noun} visible in {view2}? Answer in one word.", "style": "short"},
+  {"text": "Can the {noun} be found in {view2}? Answer yes or no and briefly explain.", "style": "explain"},
+  "Please check whether {view2} shows the {noun}. Answer yes or no.",
+  "I'm looking for the {noun}. Can you see it in {view2}?",
+  {"text": "Answer with a full sentence: is the {noun} visible in {view2}?", "style": "sentence"},
+  "Does the {noun} appear anywhere in {view2}? Answer yes or no.",
+  {"text": "Reply with yes or no only: can the {noun} be seen in {view2}?", "style": "short"},
+  "Would you say the {noun} is visible in {view2}?",
+  {"text": "Tell me whether the {noun} can be seen in {view2}, and briefly explain.", "style": "explain"},
+  "Has {view2} captured the {noun}? Please answer yes or no.",
+  "Is the {noun} among the things shown in {view2}?",
+  {"text": "Tell me in a full sentence whether the {noun} is visible in {view2}.", "style": "sentence"},
+  "Any {noun} in {view2}? Answer yes or no.",
+  "Does the close-up in {view2} include the {noun}?"
+ ],
+ "heldout": [
+  "Tell me with a yes or no whether the {noun} is visible in {view2}.",
+  "Is any part of the {noun} captured in {view2}?",
+  "Is the {noun} within {view2}? Just say yes or no.",
+  "Can you spot the {noun} in {view2}? Answer yes or no.",
+  "Is the {noun} shown in {view2}?"
+ ]
+}
